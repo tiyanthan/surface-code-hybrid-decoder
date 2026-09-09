@@ -1,0 +1,4 @@
+distance,validation_physical_error_rate,selected_threshold,mwpm_reference_error,nn_reference_error,validation_hybrid_error,mwpm_routing_pct,nn_routing_pct,mean_syndrome_weight,validation_decode_time_ms
+3,0.005,2,0.0156,0.193,0.1074,76.82,23.18,1.4572,11.796268000011878
+5,0.005,10,0.0158,0.2968,0.1324,69.52000000000001,30.48,8.5696,18.204684000011184
+7,0.005,30,0.012,0.3686,0.0978,77.38000000000001,22.62,25.1038,86.5445410000234

@@ -1,0 +1,4 @@
+distance,validation_error_rate,samples,threshold,mean_weight,median_weight,q75_weight,q90_weight,q95_weight,mwpm_routing_pct,nn_routing_pct
+3,0.005,10000,2,1.422,1.0,2.0,4.0,5.0,78.15,21.85
+5,0.005,10000,10,8.433,8.0,11.0,14.0,16.0,70.47,29.53
+7,0.005,10000,30,25.221,25.0,30.0,35.0,38.0,76.8,23.2
